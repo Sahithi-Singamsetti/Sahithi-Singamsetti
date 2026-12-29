@@ -20,13 +20,12 @@ I care about honest results, clear design and finishing what I start.
 
 <br clear="both">
 
-<!-- Add your links, then delete this line and the closing arrow line below.
 <h2 align="center">🤝 Connect</h2>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-NAME"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
-  <a href="mailto:YOU@EXAMPLE.COM"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/sahithi-singamsetti-a39936349/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn"></a>
+  <a href="mailto:sahithisingamsetti@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email"></a>
 </p>
--->
 
 <h2 align="center">💻 Tech Stack</h2>
 
